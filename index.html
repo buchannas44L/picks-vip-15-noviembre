@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tipster Miguel Cortes - Panel Futurista</title>
+  <style>
+    body {
+      font-family: 'Orbitron', Arial, sans-serif;
+      background: #050505;
+      color: #e0e0e0;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+    }
+
+    #logo {
+      width: 220px;
+      filter: drop-shadow(0 0 12px #00eaff);
+      margin-bottom: 10px;
+    }
+
+    .title-text {
+      background: linear-gradient(90deg, #00ffff, #0066ff);
+      padding: 15px;
+      font-size: 32px;
+      font-weight: bold;
+      color: #000;
+      text-shadow: 0 0 10px #00eaff;
+      box-shadow: 0 0 20px #00eaff;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .subheader {
+      text-align: center;
+      font-size: 18px;
+      margin-top: 10px;
+      margin-bottom: 25px;
+      opacity: 0.85;
+      color: #66d9ff;
+    }
+
+    .btn-container {
+      width: 100%;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .futuristic-btn {
+      background: transparent;
+      border: 2px solid #00eaff;
+      padding: 12px 20px;
+      color: #00eaff;
+      margin: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+      border-radius: 8px;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    .futuristic-btn:hover {
+      background: #00eaff;
+      color: #000;
+      box-shadow: 0 0 15px #00eaff;
+      transform: scale(1.05);
+    }
+
+    section {
+      margin: 30px auto;
+      width: 90%;
+      max-width: 1100px;
+      background: rgba(20, 20, 20, 0.7);
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+      transition: 0.4s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 35px rgba(0, 255, 255, 0.5);
+    }
+
+    h2 {
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff;
+      font-size: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #00eaff55;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #001f33;
+      color: #00eaff;
+      font-size: 15px;
+    }
+
+    tr:hover {
+      background: rgba(0, 255, 255, 0.08);
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 16px;
+      margin-top: 50px;
+      color: #ff6666;
+      text-shadow: 0 0 8px #ff0000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img id="logo" src="LOGO_PLACEHOLDER.png" alt="logo" />
+    <div class="title-text">TIPSTER MIGUEL CORTES</div>
+  </header>
+
+  <div class="subheader">CASAS DE APUESTA: DRAFTEA / PLAYDOIT</div>
+
+  <!-- Botones de interacción -->
+  <div class="btn-container">
+    <button class="futuristic-btn" onclick="scrollToSection('j125')">1.25%</button>
+    <button class="futuristic-btn" onclick="scrollToSection('j1')">1%</button>
+    <button class="futuristic-btn" onclick="scrollToSection('risk')">Riesgo</button>
+    <button class="futuristic-btn" onclick="scrollToSection('casino')">Casino</button>
+    <button class="futuristic-btn" onclick="scrollToSection('fun')">Diversión</button>
+  </div>
+
+  <!-- 1.25% por jugada -->
+  <section id="j125">
+    <h2>JUGADAS 1.25% POR APUESTA</h2>
+    <table>
+      <tr><th>Jugada</th><th>Descripción</th><th>%</th></tr>
+      <tr><td>SGA 24.5+</td><td>Shai Gilgeous-Alexander vs CHA / Más de 24.5 pts</td><td>1.25%</td></tr>
+      <tr><td>Donovan Mitchell 24.5+</td><td>Mitchell vs MEM / Más de 24.5 pts</td><td>1.25%</td></tr>
+    </table>
+  </section>
+
+  <!-- 1% por jugada -->
+  <section id="j1">
+    <h2>JUGADAS 1% POR APUESTA</h2>
+    <table>
+      <tr><th>Jugada</th><th>Descripción</th><th>%</th></tr>
+      <tr><td>Mitchell +27.5</td><td>Donovan Mitchell (CLE) más de 27.5 puntos vs MEM</td><td>1%</td></tr>
+      <tr><td>Jokic 49+ PRA</td><td>Jokic vs MIN / Pts+Reb+Ast totales 49+</td><td>1%</td></tr>
+    </table>
+  </section>
+
+  <!-- Jugadas de riesgo 0.25% -->
+  <section id="risk">
+    <h2>JUGADAS DE RIESGO (0.25%)</h2>
+    <table>
+      <tr><th>Jugada</th><th>Descripción</th><th>%</th></tr>
+      <tr><td>Jokic Triple Doble</td><td>Nikola Jokic vs MIN / Para lograr triple doble</td><td>0.25%</td></tr>
+      <tr><td>Parlay 5 Equipos</td><td>Bucks +11, Cavaliers ML, OKC -9.5, Nuggets +5.5, Raptors ML</td><td>0.25%</td></tr>
+      <tr><td>SGP Luka & Giannis</td><td>Bucks +10.5 / Luka 32.5+ pts / Giannis 31.5+</td><td>0.25%</td></tr>
+    </table>
+  </section>
+
+  <!-- Jugada de casino 0.10% -->
+  <section id="casino">
+    <h2>JUGADA DE CASINO (0.10%)</h2>
+    <table>
+      <tr><th>Jugada</th><th>Descripción</th><th>%</th></tr>
+      <tr><td>OKC -8.5 + SGA Under 30.5</td><td>Thunder -8.5 / SGA menos de 30.5 pts</td><td>0.10%</td></tr>
+    </table>
+  </section>
+
+  <!-- Jugada diversión 0.5% -->
+  <section id="fun">
+    <h2>JUGADA DE DIVERSIÓN (0.5% OPCIONAL)</h2>
+    <table>
+      <tr><th>Jugada</th><th>Descripción</th><th>%</th></tr>
+      <tr><td>Parlay SGA + Jokic</td><td>SGA 29+ pts / Jokic 26+ pts</td><td>0.5%</td></tr>
+    </table>
+    <h3 style="color:#ff4444; text-align:center; margin-top:20px; font-size:20px; text-shadow:0 0 10px #ff0000;">
+      SI TU BANK NO ES DEMASIADO GRANDE JUEGA COMO MÁXIMO 5 SELECCIONES<br>
+      SI TIENES ARRIBA DE 5K JUEGA TODAS RESPETANDO LOS PORCENTAJES
+    </h3>
+  </section>
+
+  <div class="footer">
+    "RECUERDEN QUE LAS APUESTAS NO SON INVERSIÓN, SON DIVERSIÓN CON RETORNO. JUEGUEN CANTIDADES QUE ESTÉN DISPUESTOS A PERDER."
+  </div>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
